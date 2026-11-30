@@ -1,3 +1,9 @@
+## v0.8.27 - 2026-11-29
+
+- `melt` removes ironman fields from VIC3 saves unless `--retain` is given
+- Melting EU4 and EU5 saves is about twice as fast
+- Minor updates to JSON output
+
 ## v0.8.26 - 2026-11-22
 
 - `json --interpolation` substitutes string variables
