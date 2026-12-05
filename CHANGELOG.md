@@ -1,3 +1,7 @@
+## v0.8.28 - 2026-12-04
+
+- Fix melted EU5 saves that could not be parsed when they contained quoted keys, such as mod names with spaces (`Brandenburg Country Pack="1.1"`)
+
 ## v0.8.27 - 2026-11-29
 
 - `melt` removes ironman fields from VIC3 saves unless `--retain` is given
