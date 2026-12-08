@@ -1,3 +1,8 @@
+## v0.8.29 - 2026-12-09
+
+- Fix melted EU5 saves that could not be parsed when they contained unquoted values with spaces, such as custom character names (`Custom_Name="Rafael the first"`)
+- Fix melting compressed EU4 text saves, which wrote three checksums and ran keys together on one line
+
 ## v0.8.28 - 2026-12-04
 
 - Fix melted EU5 saves that could not be parsed when they contained quoted keys, such as mod names with spaces (`Brandenburg Country Pack="1.1"`)
